@@ -4,7 +4,7 @@ using KamiToolKit.Nodes;
 using Lumina.Excel.Sheets;
 using MateriaQoL;
 
-namespace MateriaQol.RetrieveAllMateriaFromGearPiece;
+namespace MateriaQoL.RetrieveAllMateriaFromGearPiece;
 
 public class GearPieceListItemNode : ListItemNode<GearPieceNodeData>
 {

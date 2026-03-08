@@ -2,7 +2,6 @@
 using Dalamud.Plugin;
 using Dalamud.Plugin.Services;
 using KamiToolKit;
-using MateriaQol.RetrieveAllMateriaFromGearPiece;
 
 namespace MateriaQoL;
 
@@ -28,18 +27,31 @@ public sealed class Plugin : IDalamudPlugin
 
     [PluginService]
     internal static ICondition Condition { get; private set; } = null!;
+    
+    [PluginService]
+    internal static ICommandManager CommandManager { get; private set; } = null!;
 
-    private readonly RetrieveAllMateriaFromGearPiece retrieveAllMateriaFromGearPiece;
+
+    private readonly RetrieveAllMateriaFromGearPiece.RetrieveAllMateriaFromGearPiece retrieveAllMateriaFromGearPiece;
+    private readonly ExtractAllMateriaFromAllGearPieces.ExtractAllMateriaFromAllGearPieces extractAllMateriaFromAllGearPieces;
 
     public Plugin()
     {
         KamiToolKitLibrary.Initialize(PluginInterface);
-        retrieveAllMateriaFromGearPiece = new RetrieveAllMateriaFromGearPiece();
+        retrieveAllMateriaFromGearPiece = new RetrieveAllMateriaFromGearPiece.RetrieveAllMateriaFromGearPiece();
+        extractAllMateriaFromAllGearPieces = new ExtractAllMateriaFromAllGearPieces.ExtractAllMateriaFromAllGearPieces();
+
+        CommandManager.AddHandler(
+            extractAllMateriaFromAllGearPieces.Command,
+            extractAllMateriaFromAllGearPieces.CommandInfo
+        );
     }
 
     public void Dispose()
     {
         retrieveAllMateriaFromGearPiece.Dispose();
+        CommandManager.RemoveHandler(extractAllMateriaFromAllGearPieces.Command);
         KamiToolKitLibrary.Dispose();
+        
     }
 }

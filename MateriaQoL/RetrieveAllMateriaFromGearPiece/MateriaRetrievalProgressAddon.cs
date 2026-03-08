@@ -6,7 +6,7 @@ using FFXIVClientStructs.FFXIV.Component.GUI;
 using KamiToolKit;
 using KamiToolKit.Nodes;
 
-namespace MateriaQol.RetrieveAllMateriaFromGearPiece;
+namespace MateriaQoL.RetrieveAllMateriaFromGearPiece;
 
 public class MateriaRetrievalProgressAddon(
     Queue<QueuedGearPiece> queuedGearItems,

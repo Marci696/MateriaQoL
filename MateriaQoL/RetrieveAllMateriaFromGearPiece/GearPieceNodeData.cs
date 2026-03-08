@@ -1,4 +1,4 @@
-﻿namespace MateriaQol.RetrieveAllMateriaFromGearPiece;
+﻿namespace MateriaQoL.RetrieveAllMateriaFromGearPiece;
 
 public record struct GearPieceNodeData
 {

@@ -10,7 +10,7 @@ using FFXIVClientStructs.Interop;
 using Lumina.Excel.Sheets;
 using MateriaQoL;
 
-namespace MateriaQol.RetrieveAllMateriaFromGearPiece;
+namespace MateriaQoL.RetrieveAllMateriaFromGearPiece;
 
 public unsafe class RetrieveAllMateriaFromGearPiece
 {

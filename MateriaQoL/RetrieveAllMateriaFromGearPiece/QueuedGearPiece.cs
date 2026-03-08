@@ -4,7 +4,7 @@ using FFXIVClientStructs.FFXIV.Client.Game.Event;
 using FFXIVClientStructs.Interop;
 using MateriaQoL;
 
-namespace MateriaQol.RetrieveAllMateriaFromGearPiece;
+namespace MateriaQoL.RetrieveAllMateriaFromGearPiece;
 
 public enum RetrievalAttemptStatus
 {
